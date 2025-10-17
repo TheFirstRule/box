@@ -1,0 +1,220 @@
+.App{
+  padding: 20px;
+  gap: 20px;
+  text-align: center;
+}
+.result{
+  flex: 0.5;
+  background-color: var(--card-color);
+  border-radius: 10px;
+  padding: 20px;
+  box-shadow: 0 4px 4px rgba(0, 0, 0, 0.25);
+}
+.scan-butt{
+  background-color: var(--card-color);
+  padding: 10px 20px;
+  border-radius: 10px;
+  border: 1px solid var(--main-green-color);
+  font-size: 20px;
+  cursor: pointer;
+}
+.rate-container{
+  margin-bottom: 20px;
+}
+.rate-container p{
+  margin: 3px 0px;
+  font-size: 20px;
+}
+.decidion-container{
+  margin-bottom: 20px;
+}
+.decidion-container p{
+  margin: 3px 0px;
+  font-size: 20px;
+}
+.result-buttons{
+  display: flex;
+  justify-content: space-between;
+  gap: 20px;
+  max-width: 300px;
+  margin-bottom: 20px;
+}
+.result-buttons button{
+  padding: 10px 40px;
+  border-radius: 10px;
+  border: none;
+  color: var(--alt-text-color);
+  font-size: 20px;
+  cursor: pointer;
+  flex: 1;
+}
+.db-button{
+  display: flex;
+  justify-content: space-between;
+  gap: 20px;
+  max-width: 300px;
+}
+.db-button button{
+  padding: 10px 40px;
+  border-radius: 10px;
+  border: 1px solid var(--main-green-color);
+  background-color: var(--card-color);
+  color: var(--main-green-color);
+  font-size: 16px;
+  cursor: pointer;
+  flex: 1;
+  transition: all 0.3s ease;
+}
+.db-button button:hover {
+  background-color: var(--main-green-color);
+  color: var(--alt-text-color);
+}
+.inc{
+  background-color: var(--main-green-color);
+}
+
+.no-inc{
+  background-color: var(--main-red-color);
+}
+
+@media (max-aspect-ratio: 1/1) {
+  .App{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+  }  
+  .result{
+    width: 100%;
+    min-height: 300px;
+    margin: 0;
+    box-sizing: border-box;
+  }
+  .rate-container{
+    display: flex;
+    gap: 20px
+  }
+  .decidion-container{
+    display: flex;
+    gap: 20px
+  }
+}
+
+@media (min-aspect-ratio: 1/1) {
+  .App{
+    display: flex;
+  }
+  .result{
+    max-width: 300px;
+  }
+}
+
+.tables-list {
+  margin-top: 20px;
+  padding: 15px;
+  background-color: var(--card-color);
+  border-radius: 10px;
+  border: 1px solid var(--main-green-color);
+}
+
+.tables-list h3 {
+  margin: 0 0 10px 0;
+  color: var(--main-green-color);
+}
+
+.tables-list ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.tables-list li {
+  padding: 5px 0;
+  border-bottom: 1px solid rgba(0, 0, 0, 0.1);
+}
+
+.tables-list li:last-child {
+  border-bottom: none;
+}
+
+.current-db {
+  margin: 10px 0;
+  font-size: 14px;
+  color: var(--main-green-color);
+  word-break: break-all;
+}
+.sql-handler {
+  max-width: 800px;
+  margin: 0 auto;
+  padding: 20px;
+}
+
+.results-table {
+  margin-top: 20px;
+  overflow-x: auto;
+}
+
+.results-table table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 10px;
+}
+
+.results-table th,
+.results-table td {
+  border: 1px solid #ddd;
+  padding: 8px;
+  text-align: left;
+}
+
+.results-table th {
+  background-color: #f4f4f4;
+}
+
+.results-table tr:nth-child(even) {
+  background-color: #f9f9f9;
+}
+
+.results-table tr:hover {
+  background-color: #f5f5f5;
+}
+
+.modal-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background-color: rgba(0, 0, 0, 0.5);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 1000;
+}
+
+.modal-content {
+  background-color: var(--card-color);
+  padding: 20px;
+  border-radius: 10px;
+  position: relative;
+  max-width: 90%;
+  max-height: 90vh;
+  overflow-y: auto;
+}
+
+.close-modal {
+  position: absolute;
+  right: 10px;
+  top: 10px;
+  background: none;
+  border: none;
+  font-size: 24px;
+  cursor: pointer;
+  color: var(--main-text-color);
+  padding: 5px 10px;
+  border-radius: 5px;
+}
+
+.close-modal:hover {
+  background-color: rgba(0, 0, 0, 0.1);
+}
+
